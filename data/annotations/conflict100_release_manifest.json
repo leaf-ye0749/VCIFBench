@@ -1,0 +1,37 @@
+{
+  "dataset_id": "vcif-conflict-100-v1",
+  "release_date": "2026-08-22",
+  "items": 100,
+  "unique_conflict_ids": 100,
+  "unique_video_ids": 100,
+  "binary_cores": 70,
+  "ternary_cores": 30,
+  "uncued_items": 100,
+  "video_dependent_items": 95,
+  "source_counts": {
+    "MMWorld": 20,
+    "NExT-QA": 20,
+    "TempCompass": 20,
+    "Video-MME": 20,
+    "YouCook2": 20
+  },
+  "macro_category_counts": {
+    "M01": 10,
+    "M02": 10,
+    "M03": 10,
+    "M04": 10,
+    "M05": 10,
+    "M06": 10,
+    "M07": 10,
+    "M08": 10,
+    "M09": 10,
+    "M10": 10
+  },
+  "source_sha256": "8dac378350e98c08af758ea3248802983cabbc6f254a6edd27f52337ff2bdbcc",
+  "public_json_sha256": "082ae9f7ba7ae00cfcb19eec02f79929bc5291b3876bf9f7f2cbd2c6b28d0a12",
+  "public_json": "data/annotations/vcif_conflict_diagnostic_100.json",
+  "evaluator": "evaluation/eval_conflict100_unsat_detection.py",
+  "notes": [
+    "Raw videos are not redistributed."
+  ]
+}

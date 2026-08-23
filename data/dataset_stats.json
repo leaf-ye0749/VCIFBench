@@ -1,0 +1,22 @@
+{
+  "schema_version": "vcifbench-release-stats-1.0",
+  "train_dpo_records": 1080,
+  "train_dpo_underlying_instances": 540,
+  "train_unique_video_ids": 344,
+  "eval_base_records": 306,
+  "eval_base_unique_video_ids": 204,
+  "conflict100_records": 100,
+  "conflict100_unique_video_ids": 100,
+  "conflict100_binary_items": 70,
+  "conflict100_ternary_items": 30,
+  "conflict100_video_dependent_items": 95,
+  "video_manifest_rows": 549,
+  "video_manifest_unique_video_ids": 549,
+  "source_counts": {
+    "MMWorld": 64,
+    "NExT-QA": 109,
+    "TempCompass": 148,
+    "Video-MME": 111,
+    "YouCook2": 117
+  }
+}

@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+
+# Local runtime artifacts
+outputs/
+logs/
+records/
+
+# Raw videos and model weights are intentionally not versioned.
+videos/
+models/
+checkpoints/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.safetensors
+*.bin
+*.pt
+*.pth
